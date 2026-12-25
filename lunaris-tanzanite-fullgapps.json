@@ -1,12 +1,12 @@
 [
   {
-    "datetime": 1798031230,
-    "filename": "Lunaris-AOSP-tanzanite-Community-3.14-GMS-FULLGAPPS-2026122313.zip",
-    "id": "79493bc6975f53f4bd36be4da4047a6bfdfb168ea6b3e7ca34af9f34fd575a92",
+    "datetime": 1798213270,
+    "filename": "Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122515.zip",
+    "id": "7f6b92f7be43d0fda303414edce44dd84cbf71490f79ab8e83918d0f8b5ab0c3",
     "romtype": "Community",
-    "size": 2996250679,
-    "url": "https://pixeldrain.com/api/file/Wseb6CiL",
-    "version": "3.14",
-    "ota_property_files": "payload_metadata.bin:4243:106839,payload.bin:4243:2996243154,payload_properties.txt:2996247455:156,apex_info.pb:2127:1349,care_map.pb:3523:673,metadata:69:683,metadata.pb:820:1259"
+    "size": 2998967525,
+    "url": "https://pixeldrain.com/api/file/Zt76uTeo",
+    "version": "3.15",
+    "ota_property_files": "payload_metadata.bin:4201:106952,payload.bin:4201:2998960042,payload_properties.txt:2998964301:156,apex_info.pb:2103:1349,care_map.pb:3499:655,metadata:69:680,metadata.pb:817:1238"
   }
 ]

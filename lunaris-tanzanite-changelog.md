@@ -1,5 +1,24 @@
 # LunarisAOSP tanzanite (unofficial) — Changelog
 
+## 3.15 Community — 26 Desember 2026
+
+Update source Lunaris 3.15 (big update 25/12), tiga variant terpisah
+(feed OTA per variant, tidak bisa pindah variant lewat OTA):
+
+- Full GApps: `Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122515.zip`
+- GMS: `Lunaris-AOSP-tanzanite-Community-3.15-GMS-2026122518.zip`
+- Vanilla: `Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122518.zip`
+
+Android 16, patch keamanan Desember 2026, kernel HayaseYuuka 5.10.269,
+maintainer Zona X | Zona_Xi, ditandatangani kunci sendiri.
+Redesign Lunaris Bar, liquid glass, animasi gaya ColorOS, rework
+GameSpace dan OmniJaws. LunarisMarkup jadi editor screenshot bawaan;
+Google Markup tetap terpasang di Full GApps dan GMS, Vanilla hanya
+LunarisMarkup.
+Belum teruji boot di perangkat. Format data wajib bila pindah
+variant/ROM/signing key; OTA hanya dari build variant yang sama yang
+sudah membawa konfigurasi OTA ini.
+
 ## 3.14 Community — 23 Desember 2026
 
 Rilis pertama dari tree Tanzanite-Prjkt, tiga variant terpisah
