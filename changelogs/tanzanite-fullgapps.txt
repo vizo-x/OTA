@@ -1,0 +1,30 @@
+Changelog
+=========
+
+LunarisAOSP tanzanite (unofficial) - variant Full GApps
+Maintainer: Zona X | Zona_Xi
+
+27/12/2026 - 3.15 Community (fix)
+---------------
+- Millet spam dihilangkan (modul millet MIUI yatim tidak lagi dimuat)
+- Pixel Weather ditambahkan, berdampingan dengan OmniJaws
+- LunarisMarkup editor screenshot bawaan, Google Markup tetap terpasang
+- SELinux denial yang berdampak diperbaiki (property vendor, NFC, kamera, panel_info)
+- Android 16, patch keamanan Desember 2026, kernel HayaseYuuka 5.10.269
+- File: Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122710.zip
+- Belum teruji boot di perangkat
+- Format data wajib bila pindah variant/ROM/signing key
+- OTA hanya dari build variant yang sama yang sudah membawa konfigurasi OTA ini
+
+26/12/2026 - 3.15 Community (update)
+---------------
+- Source Lunaris terbaru, termasuk fix timer countdown Lunaris Bar
+
+26/12/2026 - 3.15 Community
+---------------
+- Update source Lunaris 3.15: redesign Lunaris Bar, liquid glass,
+  animasi gaya ColorOS, rework GameSpace dan OmniJaws
+
+23/12/2026 - 3.14 Community
+---------------
+- Rilis pertama dari tree Tanzanite-Prjkt
