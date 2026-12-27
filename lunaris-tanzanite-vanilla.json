@@ -1,12 +1,12 @@
 [
   {
-    "datetime": 1798298109,
-    "filename": "Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122615.zip",
-    "id": "bd3534b9a66950822c2cbb793d69d2c991db9c6c2f99dadc50c3627746114ca7",
+    "datetime": 1798370013,
+    "filename": "Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122711.zip",
+    "id": "7d1b21e940312f56d49f02c015a51aace84ae0df5a26432061da3a8802e7135b",
     "romtype": "Community",
-    "size": 1709099449,
-    "url": "https://pixeldrain.com/api/file/tRJHdGwS",
+    "size": 1709103570,
+    "url": "https://pixeldrain.com/api/file/Ec4nCjPc",
     "version": "3.15",
-    "ota_property_files": "payload_metadata.bin:4580:144218,payload.bin:4580:1709091587,payload_properties.txt:1709096225:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240"
+    "ota_property_files": "payload_metadata.bin:4580:144218,payload.bin:4580:1709095708,payload_properties.txt:1709100346:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240"
   }
 ]
