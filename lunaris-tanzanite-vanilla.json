@@ -4,15 +4,15 @@
       "maintainer": "Zona X | Zona_Xi",
       "oem": "Xiaomi",
       "device": "tanzanite",
-      "filename": "Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122713.zip",
-      "download": "https://pixeldrain.com/api/file/n9gnVbaf",
-      "timestamp": 1798378364,
-      "sha256": "a4f14a40b24d653542e59f9ef26f0ba8a194658167e46b5432e3ed2b3650ac89",
-      "size": 1709122729,
+      "filename": "Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122718.zip",
+      "download": "https://pixeldrain.com/api/file/WvpQyMs9",
+      "timestamp": 1798396069,
+      "sha256": "fabaf6a06cbb7a1e99ab7c88d9aedc4bf39002ddfd2a8b9e389142fe0ee01d8f",
+      "size": 1709122686,
       "version": "3.15",
       "buildtype": "Community",
       "gapps": "Vanilla",
-      "ota_property_files": "payload_metadata.bin:4580:144220,payload.bin:4580:1709114867,payload_properties.txt:1709119505:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240"
+      "ota_property_files": "payload_metadata.bin:4580:144220,payload.bin:4580:1709114824,payload_properties.txt:1709119462:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240"
     }
   ]
 }
