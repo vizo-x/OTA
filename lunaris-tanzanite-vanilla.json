@@ -12,7 +12,9 @@
       "version": "3.15",
       "buildtype": "Community",
       "gapps": "Vanilla",
-      "ota_property_files": "payload_metadata.bin:4580:144220,payload.bin:4580:1709114824,payload_properties.txt:1709119462:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240"
+      "ota_property_files": "payload_metadata.bin:4580:144220,payload.bin:4580:1709114824,payload_properties.txt:1709119462:156,apex_info.pb:2107:1349,care_map.pb:3503:1030,metadata:69:682,metadata.pb:819:1240",
+      "os_patch_level": "2026-12-01",
+      "os_sdk_level": 36
     }
   ]
 }
