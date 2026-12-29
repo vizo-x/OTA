@@ -4,16 +4,16 @@
       "maintainer": "Zona X | Zona_Xi",
       "oem": "Xiaomi",
       "device": "tanzanite",
-      "filename": "Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122813.zip",
-      "download": "https://pixeldrain.com/api/file/meyRNeEw",
-      "timestamp": 1798463233,
-      "sha256": "e29f92908b43e45b636e05b7442bfc964c1b2c55a987d7f12a2e391aebcf3bde",
-      "size": 3063325407,
+      "filename": "Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122816.zip",
+      "download": "https://downloads.sourceforge.net/project/zonax/Lunaris-Tanzanite/Full%20GApps/Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122816.zip",
+      "timestamp": 1798473919,
+      "sha256": "1f25152db4bf5875c7f4b2a7f36c982d10b97f43b3c2c7706b63cb1967a74bb4",
+      "size": 3063325643,
       "version": "3.15",
       "buildtype": "Community",
       "gapps": "Full GApps",
-      "ota_property_files": "payload_metadata.bin:4201:108834,payload.bin:4201:3063317924,payload_properties.txt:3063322183:156,apex_info.pb:2103:1349,care_map.pb:3499:655,metadata:69:680,metadata.pb:817:1238",
-      "os_patch_level": "2026-12-01",
+      "ota_property_files": "payload_metadata.bin:4201:108834,payload.bin:4201:3063318160,payload_properties.txt:3063322419:156,apex_info.pb:2103:1349,care_map.pb:3499:655,metadata:69:680,metadata.pb:817:1238",
+      "os_patch_level": "2026-12-05",
       "os_sdk_level": 36
     }
   ]

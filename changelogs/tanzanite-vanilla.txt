@@ -4,6 +4,31 @@ Changelog
 LunarisAOSP tanzanite (unofficial) - variant Vanilla
 Maintainer: Zona X | Zona_Xi
 
+29/12/2026 - 3.15 Community (SPL)
+---------------
+- Security patch level diselaraskan ke 2026-12-05
+  (sebelumnya 2026-12-01) supaya Install local update / OTA
+  tidak ditolak update_engine sebagai downgrade dari SPL
+  terpasang 2026-12-05 hasil spoof Pixel props
+- Fix lingkaran HBM fingerprint tertinggal setelah unlock
+  (local HBM dimatikan saat sesi auth berhenti)
+- Tanpa BitChord dan tanpa aplikasi Google di variant ini
+  (BitChord v1.12 hanya di Full GApps + GMS; BitChord
+  berlisensi GPL-3.0, source https://github.com/TeamBitChord/BitChord/tree/v1.12)
+- OTA check dan menu Recent changes menunjuk repo sendiri
+  vizo-x/OTA per variant
+- Millet spam dihilangkan (modul millet MIUI yatim tidak lagi dimuat)
+- LunarisMarkup satu-satunya editor screenshot, OmniJaws tetap ada
+- SELinux denial yang berdampak diperbaiki (property vendor, NFC, kamera, panel_info)
+- Android 16, patch keamanan Desember 2026 (SPL 2026-12-05), kernel HayaseYuuka 5.10.269
+- File: Lunaris-AOSP-tanzanite-Community-3.15-VANILLA-2026122817.zip
+- Belum teruji boot di perangkat
+- Format data wajib bila pindah variant/ROM/signing key
+- OTA hanya dari build variant yang sama yang membawa overlay OTA ini;
+  build sebelumnya update lewat flash manual / Install local update
+- Zip lama ber-SPL 2026-12-01 ditolak updater dari build ini;
+  rollback lewat sideload recovery
+
 28/12/2026 - 3.15 Community (fingerprint)
 ---------------
 - Fix lingkaran HBM fingerprint tertinggal setelah unlock
