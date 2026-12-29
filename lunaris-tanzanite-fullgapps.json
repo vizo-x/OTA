@@ -1,3 +1,20 @@
 {
-  "response": []
+  "response": [
+    {
+      "maintainer": "Zona X | Zona_Xi",
+      "oem": "Xiaomi",
+      "device": "tanzanite",
+      "filename": "Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122906.zip",
+      "download": "https://downloads.sourceforge.net/project/zonax/Lunaris-Tanzanite/Full%20GApps/Lunaris-AOSP-tanzanite-Community-3.15-GMS-FULLGAPPS-2026122906.zip",
+      "timestamp": 1798525103,
+      "sha256": "861d8e46c47128a3e72bc2a4d7e412f167aff6fd4cb40bd776dac67fa4ff4e52",
+      "size": 3063325271,
+      "version": "3.15",
+      "buildtype": "Community",
+      "gapps": "Full GApps",
+      "ota_property_files": "payload_metadata.bin:4201:108834,payload.bin:4201:3063317788,payload_properties.txt:3063322047:156,apex_info.pb:2103:1349,care_map.pb:3499:655,metadata:69:680,metadata.pb:817:1238",
+      "os_patch_level": "2026-12-05",
+      "os_sdk_level": 36
+    }
+  ]
 }

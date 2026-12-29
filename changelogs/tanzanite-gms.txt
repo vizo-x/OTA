@@ -4,6 +4,19 @@ Changelog
 LunarisAOSP tanzanite (unofficial) - variant GMS
 Maintainer: Zona X | Zona_Xi
 
+
+29/12/2026 - 3.15 Community (pengganti SPL, tanpa fix fingerprint)
+---------------
+- Build SPL 2026122816/17 DITARIK dari feed OTA: seluruh layar
+  kedap-kedip setelah terinstall di perangkat maintainer
+- Fix lingkaran HBM fingerprint (patch 0006) DICABUT; perilaku
+  HBM kembali seperti build BitChord, lingkaran sesekali bisa
+  tertinggal setelah unlock dan hilang setelah lock lagi
+- Isi lain sama dengan build SPL: SPL 2026-12-05, BitChord v1.12
+  presigned (Full GApps + GMS), millet, Pixel Weather, SELinux, OTA overlay
+- BitChord berlisensi GPL-3.0, source: https://github.com/TeamBitChord/BitChord/tree/v1.12
+- File: Lunaris-AOSP-tanzanite-Community-3.15-GMS-2026122907.zip
+- Belum teruji boot di perangkat
 29/12/2026 - 3.15 Community (SPL)
 ---------------
 - Security patch level diselaraskan ke 2026-12-05
